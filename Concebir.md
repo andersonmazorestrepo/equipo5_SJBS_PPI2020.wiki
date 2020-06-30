@@ -8,10 +8,8 @@ ven las personas, la falta de ayuda, de conciencia, de apoyo grupal. Falta de ga
 lugares se vean más ecológicos, limpios y habitables. En Medellín aunque no lo parezca si hay intensiones de
 reciclar, el problema es que no saben cómo hacerlo correctamente y no están bien informados.
 
-## ALCANCE: Aplicativo móvil que permita al cliente servidor que desde el barrio logre concientizar a las comunidades
-pertenecientes a este sobre la importancia del cuidado del medio ambiente, además de contribuir a reciclar y
-beneficiar a las personas que viven de este al manejo de una separación de manera correcta
-Nuestra idea es enfocarnos más que todo en ese 0.05% y el 3.4% ya que estos son los más propensos hacerlo mal,
+## ALCANCE: Aplicativo móvil que permita al cliente servidor que desde el barrio logre concientizar a las comunidades pertenecientes a este sobre la importancia del cuidado del medio ambiente, además de contribuir a reciclar y beneficiar a las personas que viven de este al manejo de una separación de manera correcta
+## Nuestra idea es enfocarnos más que todo en ese 0.05% y el 3.4% ya que estos son los más propensos hacerlo mal,
 puesto que no lo hacen con un objetivo real. 
 
 ## VISIÓN DEL PRODUCTO: Es un proyecto para el público que tiene como problema la contaminación del medio ambiente por falta de conocimientos y ayudas con el reciclaje, se llama ECOARTE y es una plataforma móvil que permite la interacción entre personas que quieran regalar su reciclaje y otras que lo deseen recibir, también tienen información relacionada con el reciclaje, a diferencia de las demás plataformas, la nuestra no solo permite el contacto entre personas sino que también les da el conocimiento de como reciclar correctamente; nuestro proyecto le ahorrará tiempo a los recicladores y contribuirá a la mejora del medio ambiente.
