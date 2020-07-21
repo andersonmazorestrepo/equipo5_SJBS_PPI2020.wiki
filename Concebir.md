@@ -17,6 +17,7 @@ puesto que no lo hacen con un objetivo real.
 ## VISIÓN DEL PRODUCTO:
  Es un proyecto para el público que tiene como problema la contaminación del medio ambiente por falta de conocimientos y ayudas con el reciclaje, se llama ECOARTE y es una plataforma móvil que permite la interacción entre personas que quieran regalar su reciclaje y otras que lo deseen recibir, también tienen información relacionada con el reciclaje, a diferencia de las demás plataformas, la nuestra no solo permite el contacto entre personas sino que también les da el conocimiento de como reciclar correctamente; nuestro proyecto le ahorrará tiempo a los recicladores y contribuirá a la mejora del medio ambiente.
 
+##INTERESADOS
 <table>
   <tr>
     <td>INTERESADOS:
@@ -42,6 +43,7 @@ puesto que no lo hacen con un objetivo real.
   </tr>
 </table>
 
+##VALIDACIÓN 
 Nombre:Yesenia cano grisales
 ¿Por qué es importante y útil la idea del proyecto?: Pues me parece una idea interesante puesto que no tengo claridad de los sitios donde se puede llevar el reciclaje y con esta herramienta que proponen me dan esa facilidad adicional a que me explican la forma adecuada de reciclar
 ¿Cuál es el público a quien le serviría?:Considero que esta herramienta nos puede servir a todos las personas que de alguna forma queremos poder nuestro grano de arena para cuidar el medio ambiente
