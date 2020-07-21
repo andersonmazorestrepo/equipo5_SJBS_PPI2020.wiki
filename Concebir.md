@@ -41,3 +41,18 @@ puesto que no lo hacen con un objetivo real.
     -Motivar a los ciudadanos a inculcarse y acostumbrase a reciclar.</td>
   </tr>
 </table>
+
+Nombre:Yesenia cano grisales
+¿Por qué es importante y útil la idea del proyecto?: Pues me parece una idea interesante puesto que no tengo claridad de los sitios donde se puede llevar el reciclaje y con esta herramienta que proponen me dan esa facilidad adicional a que me explican la forma adecuada de reciclar
+¿Cuál es el público a quien le serviría?:Considero que esta herramienta nos puede servir a todos las personas que de alguna forma queremos poder nuestro grano de arena para cuidar el medio ambiente
+
+Nombre: Manuela
+Cargo: recicladora.
+¿Por qué es importante y útil la idea del proyecto?: por que ayuda a facilitar nuestra labor como recicladores
+¿Cuál es el público a quien le serviría?: A los que viven del reciclaje y a los que lo hacen por ayudar a las personas y al medio ambiente
+
+Nombre:Gloria Yanet Restrepo
+Cargo:Recicladora
+¿Por qué es importante y útil la idea del proyecto?:El proyecto util porque flexibiliza y facilita el labor de los recicladores y me parece importante ya que el ciudadano que quiera reciclar lo puede hacer.
+¿Cuál es el público a quien le serviría?: A los recicladores y a los ciudadanos que este interesados en un ambiente mas sano.
+
