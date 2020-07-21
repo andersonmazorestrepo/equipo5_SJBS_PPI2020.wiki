@@ -40,7 +40,6 @@ puesto que no lo hacen con un objetivo real.
   </tr>
 </table>
 
-## VALIDACIÓN 
 Nombre:Yesenia cano grisales
 ¿Por qué es importante y útil la idea del proyecto?: Pues me parece una idea interesante puesto que no tengo claridad de los sitios donde se puede llevar el reciclaje y con esta herramienta que proponen me dan esa facilidad adicional a que me explican la forma adecuada de reciclar
 ¿Cuál es el público a quien le serviría?:Considero que esta herramienta nos puede servir a todos las personas que de alguna forma queremos poder nuestro grano de arena para cuidar el medio ambiente
