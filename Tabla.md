@@ -1,8 +1,5 @@
 <table>
-  <tr>
-    <td>VISION: Es un proyecto para el público que tiene como problema la contaminación del medio ambiente por la falta de conocimiento y ayudas con el reciclaje, se llama ECOARTE y es una plataforma móvil que permite la interacción entre personas que quieren regalas su reciclaje y otras que lo deseen recibir, también tiene información relacionada con el reciclaje, a diferencia de las demás plataformas, la nuestra solo permite el contacto entre personas sino que también le da el conocimiento de como reciclar correctamente; nuestro proyecto9 le ahorrara tiempo a los recicladores y contribuirá a la mejora del medio ambiente.</td>
-    
-  </tr>
+
   <tr>
     <td>INTERESADOS:
     -RECICLADORES: Usuario interesado en la facilitación de su labor.
