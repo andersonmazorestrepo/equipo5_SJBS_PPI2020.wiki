@@ -78,7 +78,7 @@ puesto que no lo hacen con un objetivo real.
 <td>Gloria Yanet Restrepo</td>
 <td>Gloria Yanet Restrepo</td>
 <td>Recicladora </td>
-<td>El proyecto util porque flexibiliza y facilita el labor de los recicladores y me parece importante ya que el ciudadano que quiera reciclar lo puede hacer.</td> 
+<td>El proyecto es útil porque flexibiliza y facilita el labor de los recicladores y me parece importante ya que el ciudadano que quiera reciclar lo puede hacer.</td> 
 <td>A los recicladores y a los ciudadanos que este interesados en un ambiente mas sano.</td>
 </tr>
 <tr>
@@ -93,7 +93,7 @@ puesto que no lo hacen con un objetivo real.
 <td>Rubiela Restrepo G.</td>
 <td>Ama de casa</td>
 <td>El proyecto es útil porque facilita a quienes desean reciclar desde casa</td>
-<td>Todo el que quiera reciclar</td>
+<td>Todo el que quiera reciclar y cuidar del medio ambiente</td>
 </tr>
 </table>
 
