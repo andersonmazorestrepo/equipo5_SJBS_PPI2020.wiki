@@ -1,4 +1,5 @@
-## DIAGRAMA DE PESCADO
-[Diagrama de pescado](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/Diagrama%20de%20pescado.png?raw=true)
+## MAPA DE USUARIOS
+![](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/MAPA%20DE%20USUARIO.png?raw=true)
 
-HOLA COMO ESTAN XD
+
+
