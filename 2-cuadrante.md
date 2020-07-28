@@ -1,6 +1,4 @@
-[identificskhijmn](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/IDI%201.png?raw=true)
+## DIAGRAMA DE PESCADO
+[Diagrama de pescado](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/Diagrama%20de%20pescado.png?raw=true)
 
-## titulo
-
-
-jb ujgbvuyfuydtdgd cutgdcy
+HOLA COMO ESTAN XD
