@@ -16,6 +16,16 @@ puesto que no lo hacen con un objetivo real.
 
 ## VISIÓN DEL PRODUCTO:
  Es un proyecto para el público que tiene como problema la contaminación del medio ambiente por falta de conocimientos y ayudas con el reciclaje, se llama ECOARTE y es una plataforma móvil que permite la interacción entre personas que quieran regalar su reciclaje y otras que lo deseen recibir, también tienen información relacionada con el reciclaje, a diferencia de las demás plataformas, la nuestra no solo permite el contacto entre personas sino que también les da el conocimiento de como reciclar correctamente; nuestro proyecto le ahorrará tiempo a los recicladores y contribuirá a la mejora del medio ambiente.
+## IDENTIFICACIÓN DE LOS INTERESADOS
+[IDI](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/Screenshot_2.png?raw=true)
+
+[IDI 1](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/IDI%201.png?raw=true)
+
+[IDI 2](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/IDI%202.png?raw=true)
+
+[IDI 3](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/IDI%203.png?raw=true)
+
+[IDI 4](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/IDI4.png?raw=true)
 
 ## INTERESADOS
 <table>
@@ -40,17 +50,5 @@ puesto que no lo hacen con un objetivo real.
   </tr>
 </table>
 
-Nombre:Yesenia cano grisales
-¿Por qué es importante y útil la idea del proyecto?: Pues me parece una idea interesante puesto que no tengo claridad de los sitios donde se puede llevar el reciclaje y con esta herramienta que proponen me dan esa facilidad adicional a que me explican la forma adecuada de reciclar
-¿Cuál es el público a quien le serviría?:Considero que esta herramienta nos puede servir a todos las personas que de alguna forma queremos poder nuestro grano de arena para cuidar el medio ambiente
-
-Nombre: Manuela
-Cargo: recicladora.
-¿Por qué es importante y útil la idea del proyecto?: por que ayuda a facilitar nuestra labor como recicladores
-¿Cuál es el público a quien le serviría?: A los que viven del reciclaje y a los que lo hacen por ayudar a las personas y al medio ambiente
-
-Nombre:Gloria Yanet Restrepo
-Cargo:Recicladora
-¿Por qué es importante y útil la idea del proyecto?:El proyecto util porque flexibiliza y facilita el labor de los recicladores y me parece importante ya que el ciudadano que quiera reciclar lo puede hacer.
-¿Cuál es el público a quien le serviría?: A los recicladores y a los ciudadanos que este interesados en un ambiente mas sano.
+## VALIDACIÓN DE USUARIOS
 
