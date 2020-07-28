@@ -19,12 +19,13 @@ puesto que no lo hacen con un objetivo real.
 ## IDENTIFICACIÓN DE LOS INTERESADOS
 [IDI](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/Screenshot_2.png?raw=true)
 
+##
 [IDI 1](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/IDI%201.png?raw=true)
-
+##
 [IDI 2](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/IDI%202.png?raw=true)
-
+##
 [IDI 3](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/IDI%203.png?raw=true)
-
+##
 [IDI 4](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/IDI4.png?raw=true)
 
 ## INTERESADOS
