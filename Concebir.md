@@ -17,8 +17,8 @@ puesto que no lo hacen con un objetivo real.
 ## VISIÓN DEL PRODUCTO:
  Es un proyecto para el público que tiene como problema la contaminación del medio ambiente por falta de conocimientos y ayudas con el reciclaje, se llama ECOARTE y es una plataforma móvil que permite la interacción entre personas que quieran regalar su reciclaje y otras que lo deseen recibir, también tienen información relacionada con el reciclaje, a diferencia de las demás plataformas, la nuestra no solo permite el contacto entre personas sino que también les da el conocimiento de como reciclar correctamente; nuestro proyecto le ahorrará tiempo a los recicladores y contribuirá a la mejora del medio ambiente.
 ## IDENTIFICACIÓN DE LOS INTERESADOS
+##
 [Tabla identificación de los intereados](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/Screenshot_2.png?raw=true)
-
 ##
 [identificación de los usuarios 1](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/IDI%201.png?raw=true)
 ##
@@ -27,6 +27,7 @@ puesto que no lo hacen con un objetivo real.
 [identificación de los usuarios 3](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/IDI%203.png?raw=true)
 ##
 [identificación de los usuarios 4](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/IDI4.png?raw=true)
+##
 
 ## INTERESADOS
 <table>
