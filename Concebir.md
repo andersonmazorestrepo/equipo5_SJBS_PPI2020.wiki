@@ -52,4 +52,48 @@ puesto que no lo hacen con un objetivo real.
 </table>
 
 ## VALIDACIÓN DE USUARIOS
+<table>
+<tr>
+<td>Nombre</td>
+<td>Firma</td>
+<td>Cargo</td>
+<td>¿Por qué es importante y útil la idea del proyecto?</td>
+<td>¿Cuál es el público a quien le serviría?</td>
+</tr>
+<tr>
+<td>Yesenia Cano Grisales</td>
+<td>Yesenia Cano</td>
+<td>Recicladora</td>
+<td>Pues me parece una idea interesante puesto que no tengo claridad de los sitios donde se puede llevar el reciclaje y con esta herramienta que proponen me dan esa facilidad adicional a que me explican la forma adecuada de reciclar</td>
+<td>Considero que esta herramienta nos puede servir a todos las personas que de alguna forma queremos poder nuestro grano de arena para cuidar el medio ambiente</td>
+</tr>
+<tr>
+<td>Manuela Gómez</td>
+<td>Manuela G</td>
+<td>Recicladora</td>
+<td>por que ayuda a facilitar nuestra labor como recicladores</td>
+<td>A los que viven del reciclaje y a los que lo hacen por ayudar a las personas y al medio ambiente</td>
+</tr>
+<tr>
+<td>Gloria Yanet Restrepo</td>
+<td>Gloria Yanet Restrepo</td>
+<td>Recicladora </td>
+<td>El proyecto util porque flexibiliza y facilita el labor de los recicladores y me parece importante ya que el ciudadano que quiera reciclar lo puede hacer.</td> 
+<td>A los recicladores y a los ciudadanos que este interesados en un ambiente mas sano.</td>
+</tr>
+<tr>
+<td>Karen Uribe Morales</td>
+<td>Karen Uribe</td>
+<td>Me parece una forma muy útil y fácil a la hora reciclar, así podemos ayudar un poco más al medio ambiente y al ecosistema y se nos hace menos complicado</td>
+<td>Para personas mayores de 10 años</td>
+</tr>
+<tr>
+<td>Maria Rubiela Restrepo</td>
+<td>Rubiela Restrepo G.</td>
+<td>Ama de casa</td>
+<td>El proyecto es útil porque facilita a quienes desean reciclar desde casa</td>
+<td>Todo el que quiera reciclar</td>
+</tr>
+</table>
+
 
