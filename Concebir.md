@@ -84,6 +84,7 @@ puesto que no lo hacen con un objetivo real.
 <tr>
 <td>Karen Uribe Morales</td>
 <td>Karen Uribe</td>
+<td>Estudiante</td>
 <td>Me parece una forma muy útil y fácil a la hora reciclar, así podemos ayudar un poco más al medio ambiente y al ecosistema y se nos hace menos complicado</td>
 <td>Para personas mayores de 10 años</td>
 </tr>
