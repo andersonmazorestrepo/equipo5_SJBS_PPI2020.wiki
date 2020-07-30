@@ -14,8 +14,7 @@ Aplicativo móvil que permita al cliente servidor que desde el barrio logre conc
 Nuestra idea es enfocarnos más que todo en ese 0.05% y el 3.4% ya que estos son los más propensos hacerlo mal,
 puesto que no lo hacen con un objetivo real. 
 
-## VISIÓN DEL PRODUCTO:
- Es un proyecto para el público que tiene como problema la contaminación del medio ambiente por falta de conocimientos y ayudas con el reciclaje, se llama ECOARTE y es una plataforma móvil que permite la interacción entre personas que quieran regalar su reciclaje y otras que lo deseen recibir, también tienen información relacionada con el reciclaje, a diferencia de las demás plataformas, la nuestra no solo permite el contacto entre personas sino que también les da el conocimiento de como reciclar correctamente; nuestro proyecto le ahorrará tiempo a los recicladores y contribuirá a la mejora del medio ambiente.
+
 ## IDENTIFICACIÓN DE LOS INTERESADOS
 
 ![Tabla identificación de los intereados](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/Screenshot_2.png?raw=true)
@@ -51,6 +50,9 @@ puesto que no lo hacen con un objetivo real.
     -Motivar a los ciudadanos a inculcarse y acostumbrase a reciclar.</td>
   </tr>
 </table>
+
+## VISIÓN DEL PRODUCTO:
+ Es un proyecto para el público que tiene como problema la contaminación del medio ambiente por falta de conocimientos y ayudas con el reciclaje, se llama ECOARTE y es una plataforma móvil que permite la interacción entre personas que quieran regalar su reciclaje y otras que lo deseen recibir, también tienen información relacionada con el reciclaje, a diferencia de las demás plataformas, la nuestra no solo permite el contacto entre personas sino que también les da el conocimiento de como reciclar correctamente; nuestro proyecto le ahorrará tiempo a los recicladores y contribuirá a la mejora del medio ambiente.
 
 ## VALIDACIÓN DE USUARIOS
 <table>
