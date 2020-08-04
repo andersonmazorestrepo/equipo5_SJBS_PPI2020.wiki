@@ -39,7 +39,7 @@ interés y es rentable en mi labor.
 ## PROTOTIPO DE BAJA FIDELIDAD
 [Prototipo baja fidelidad - Marvelapp](https://marvelapp.com/prototype/79cec28/screen/71683406)
 
-## Flujo de tareas por funcionalidades
+## FLUJO DE TAREAS POR FUNCIONALIDADES
 
 Como donador de reciclaje, quiero consultar la información de como reciclar adecuadamente, para hacer mejor uso de la labor.
 ![](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/FLUJO%20TAREAS1.png?raw=true)
