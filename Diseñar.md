@@ -45,8 +45,8 @@ interés y es rentable en mi labor.
 <td>Nombre</td>
 <td>Firma</td>
 <td>Cargo</td>
-<td>¿Por qué es importante y útil la idea del proyecto?</td>
-<td>¿Cuál es el público a quien le serviría?</td>
+<td>¿Es clara y fácil usar la aplicación?</td>
+<td>¿Tiene sugerencias y cuáles son?</td>
 </tr>
 <tr>
 <td>Elizabeth Cano Grisales</td>
