@@ -52,16 +52,15 @@ interés y es rentable en mi labor.
 <td>Elizabeth Cano Grisales</td>
 <td>Elizabeth Cano </td>
 <td>Madre de familia</td>
-<td>Me parece que la aplicación tiene una buena fusión me gusta su diseño y es fácil de entender de que se trata</td>
-<td>Mi sugerencia es que tuvieran en cuenta que algunos de los recicladores tal vez no puedan ingresar a la aplicación ya sea por motivos de estabilidad económica o porque no tenga las herramientas necesarias para entrar a este</td>
+<td>Me parece que la aplicación tiene una buena fusión me gusta su diseño y es fácil de entender de que se trata.</td>
+<td>Mi sugerencia es que tuvieran en cuenta que algunos de los recicladores tal vez no puedan ingresar a la aplicación ya sea por motivos de estabilidad económica o porque no tenga las herramientas necesarias para entrar a este.</td>
 </tr>
 <tr>
 <td>Manuela Gómez</td>
 <td>Manuela G</td>
 <td>Recicladora</td>
-<td>La aplicación si es clara, precisa y me parece que es lo más sencilla de usar posible, tiene sus respectivas instrucciones y son bastante claras 
-</td>
-<td>En realidad no tengo ninguna sugerencia, todo está bien organizado y tiene sus partes necesarias para un buen funcionamiento</td>
+<td>La aplicación si es clara, precisa y me parece que es lo más sencilla de usar posible, tiene sus respectivas instrucciones y son bastante claras.</td>
+<td>En realidad no tengo ninguna sugerencia, todo está bien organizado y tiene sus partes necesarias para un buen funcionamiento.</td>
 </tr>
 <tr>
 <td>Gloria Yanet Restrepo</td>
