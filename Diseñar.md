@@ -39,5 +39,19 @@ interés y es rentable en mi labor.
 ## PROTOTIPO DE BAJA FIDELIDAD
 [Prototipo baja fidelidad - Marvelapp](https://marvelapp.com/prototype/79cec28/screen/71683406)
 
+## Flujo de tareas por funcionalidades
+
+Como donador de reciclaje, quiero consultar la información de como reciclar adecuadamente, para hacer mejor uso de la labor.
+![](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/FLUJO%20TAREAS1.png?raw=true)
+
+Como reciclador quiero que la aplicación me informe y especifique que tipo o que cantidad de reciclaje es el que se esta donando.
+![](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/FLUJO%20TAREAS1.png?raw=true)
+
+Como programador, quiero contribuir al cuidado del medio ambiente y preservar la acción de reciclar, para mantener limpio y estable el ecosistema.
+
+![](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/FLUJO%20DE%20TAREAS%203.png?raw=true)
+
+Como reciclador, quiero ver los diferentes puntos de los destinos o encuentros de reciclaje, para poder localizarme y guiarme hacia donde ir.
+![](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/FLUJO%20DE%20TAREAS%204.png?raw=true)
 
 
