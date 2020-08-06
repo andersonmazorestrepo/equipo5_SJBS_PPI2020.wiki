@@ -1,19 +1,19 @@
 ## HISTORIA DE USUARIO Y CRITERIOS DE ACEPTACIÓN
 
-•	Como reciclador, Quiero ver los diferentes puntos de los destinos o encuentros de reciclaje, para poder localizar y guiarme hacia dónde ir.
+# Como reciclador, Quiero ver los diferentes puntos de los destinos o encuentros de reciclaje, para poder localizar y guiarme hacia dónde ir.
 1. El sistema debe permitir al usuario o al reciclador verificar el reciclaje donado.
 2. Comprobar que el reciclaje donado sea el que se especifica en la aplicación.
 3. Visualizar en puntos verdes los lugares donde aún no se ha programado ningún encuentro de donación de reciclaje.
 4. Visualizar en puntos rojos los lugares comprometidos entre la persona que va a donar y el reciclador.
-•	Como ciudadano y reciclador, Quiero adquirir conocimientos de reciclaje por medio de la aplicación, para ayudar a mejorar el medio ambiente.
+# Como ciudadano y reciclador, Quiero adquirir conocimientos de reciclaje por medio de la aplicación, para ayudar a mejorar el medio ambiente.
 1. Debe contener la información y el paso a paso de como introducir los datos e información necesario para el usuario.
 2. El usuario que no esté registrado, el sistema no le permitirá acceder a las donaciones, ni podrá donar.
 3. Debe contener la información de cómo reciclar correctamente con información verídica. 
-•	Como reciclador, Quiero que la aplicación me informe y especifique que tipo y cantidad de reciclaje es el que esta donando, para saber si es de mi interés y es rentable en mi labor.
+# Como reciclador, Quiero que la aplicación me informe y especifique que tipo y cantidad de reciclaje es el que esta donando, para saber si es de mi interés y es rentable en mi labor.
 1. Si el reciclado tarda 30 minutos en  llegar al destino, automáticamente el reciclaje que me correspondía será revindicado a otro reciclador que este cercano, dispuesto y disponible a recogerlo.
 2. Se deben ver los puntos de donación de reciclaje en un mapa con un rango de 1 km de radio.
 
-•	Como programador, quiero contribuir al cuidado del medio ambiente y preservar la acción de reciclar, para mantener estable y limpio el ecosistema.
+# Como programador, quiero contribuir al cuidado del medio ambiente y preservar la acción de reciclar, para mantener estable y limpio el ecosistema.
 
 
 ## MAPA DE USUARIOS
