@@ -88,6 +88,7 @@ Como programador, quiero contribuir al cuidado del medio ambiente y preservar la
 Como ciudadano y reciclador, Quiero adquirir conocimientos de reciclaje por medio de la aplicación, para ayudar a mejorar el medio ambiente.
 ![](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/FLUJO%20TAREAS1.png?raw=true)
 
-## PROTOTIPO ALTA FIDELIDAD[alta fideldiad](https://marvelapp.com/prototype/79cec28)
+## PROTOTIPO ALTA FIDELIDAD
+[Prototipo alta fidelidad](https://marvelapp.com/prototype/79cec28)
 
 
