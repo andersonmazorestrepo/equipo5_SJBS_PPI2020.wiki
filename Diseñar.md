@@ -71,7 +71,9 @@
 </table>
 
 
+## CUADRO DE OBJETOS APLICANDO METODOLOGÍA OOUX
 
+![](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/ooux.png?raw=true)
 
 ## FLUJO DE TAREAS POR FUNCIONALIDADES
 
