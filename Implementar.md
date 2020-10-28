@@ -18,6 +18,7 @@
 [SCRIPT BD](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/BD/Script_BD.txt)
 
 ## Construir los servicios principales del Backend que se deben implementar de acuerdo con las reglas de negocio y conectarlo con la Base de Datos
+[SERVICIOS BACKEND](https://repl.it/@AndersonMazo/BackendEcoarte#src/routes/routes.js)
 
 
 
