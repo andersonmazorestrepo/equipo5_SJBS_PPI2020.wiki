@@ -9,6 +9,7 @@
 
 
 ## Definir los servicios del Backend que se deben implementar de acuerdo con las reglas de negocio.
+[DEFINICION SERVICIOS](https://drive.google.com/file/d/1O8bHKjLtUsyPNywBOtnBpcI1A8W3TX2q/view?usp=sharing)
 
 ## Diseño del modelo lógico de datos
 ![](https://github.com/andersonmazorestrepo/equipo5_SJBS_PPI2020/blob/master/DIAGRAMA%20ENTIDAD.png?raw=true)
