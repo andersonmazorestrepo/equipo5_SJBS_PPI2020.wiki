@@ -1,7 +1,7 @@
 ## Implementación en el Frontend haciendo uso de ReactJS evidenciando la navegación de acuerdo con los prototipos de alta fidelidad
-# VIDEO YOUTUBE
+### VIDEO YOUTUBE
 [VIDEO](https://www.youtube.com/watch?v=gdwx3FsSUdE)
-#ENLACE APLICATIVO EN REACT
+### ENLACE APLICATIVO EN REACT
 [ECOARTE LINK](https://y1gmc.csb.app/Inicio)
 
 ## Diseño del modelo entidad-relación 
